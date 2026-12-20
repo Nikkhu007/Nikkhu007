@@ -30,7 +30,7 @@ Third-year **Computer Engineering** student at **PCCOER (SPPU), Pune** — build
 
 - 🔭 I engineer complete products end-to-end — frontend, backend, database, deployment — not just demos
 - 🤖 Deep focus on **LLM-powered applications**: prompt engineering, Claude API integration, local AI pipelines
-- 📱 Shipped a production app to the **Google Play Store** and deployed 10+ full-stack projects on Vercel, Render & MongoDB Atlas
+- 📱 Built and signed an Android release with EAS (Expo Application Services), and deployed 10+ full-stack projects on Vercel, Render & MongoDB Atlas
 - 🎮 Currently building a 2D platformer in **Unity 6** alongside my web & AI work
 - ⚡ Product-engineering mindset: fast iterations, real users, working software over slides
 
@@ -88,10 +88,10 @@ MelodAI is my flagship build — a Spotify-style experience where an AI service 
 </details>
 
 <details>
-<summary><b>💰 WealthSpring — Personal Finance App (Google Play Store)</b></summary>
+<summary><b>💰 WealthSpring — Personal Finance App (React Native + Web)</b></summary>
 <br/>
 
-> A smart personal finance & wealth-management app — built in React Native, shipped to production on the Play Store, with a companion web version.
+> A smart personal finance and wealth-management app built in React Native, with a companion Next.js web version.
 
 | Aspect | Details |
 |--------|---------|
@@ -99,10 +99,10 @@ MelodAI is my flagship build — a Spotify-style experience where an AI service 
 | **Scale** | Two clients (Android + Web) sharing one product vision |
 | **Performance** | Optimized mobile bundles via EAS production build pipeline |
 | **Security** | KYC onboarding flow, secure user data handling |
-| **Impact** | 📱 Published on the Google Play Store — full release cycle: build → sign → review → ship |
+| **Impact** | 📱 Android release built and signed with EAS (Expo Application Services) — production APK pipeline configured end to end |
 | **Repository** | [wealth-spring](https://github.com/Nikkhu007/wealth-spring) · [wealth-spring-web](https://github.com/Nikkhu007/wealth-spring-web) |
 
-Taking an app through Google Play review — signing, versioning, store listing, production builds — gave me the release-engineering experience most student projects never reach.
+Setting up the release side — EAS build profiles, signing configuration, versioning, production builds — gave me the release-engineering experience most student projects never reach.
 
 </details>
 
@@ -211,7 +211,7 @@ AURA is where I experiment with what music apps look like when AI does the creat
 Designing, building and shipping complete software products independently — owning every layer from UI to deployment.
 
 - Shipped **10+ full-stack projects** across web (MERN, Next.js), mobile (React Native, Kotlin) and AI domains
-- Published a production finance app to the **Google Play Store** through the full EAS build & release pipeline
+- Configured a full EAS build pipeline and signed an Android release (APK) for a personal finance app
 - Architected a **3-service AI platform** (React + Express + Python FastAPI) with a scikit-learn recommendation engine
 - Built an **offline voice AI assistant** in Python — wake-word detection, Whisper STT, local LLM inference, TTS and vector memory
 - Deployed and maintain live products on **Vercel, Render and MongoDB Atlas**
@@ -226,7 +226,7 @@ Designing, building and shipping complete software products independently — ow
 
 | 🏅 Recognition | 📋 Details |
 |:---:|:---|
-| **Play Store Developer** | Published WealthSpring to the Google Play Store — complete production release cycle |
+| **Android Release Engineering** | Built and signed a production APK for WealthSpring through EAS build profiles |
 | **11 Public Repositories** | Full-stack, mobile, AI and game projects — built, documented and shipped |
 | **Multi-Service Architect** | Designed a 3-service AI music platform with isolated Python AI microservice |
 | **Local AI Builder** | Engineered an offline Jarvis-style voice assistant running entirely on-device |
