@@ -19,8 +19,6 @@
 <br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=Nikkhu007&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS"/>
-<img src="https://img.shields.io/github/followers/Nikkhu007?style=for-the-badge&logo=github&color=8B5CF6&labelColor=0D1117&label=FOLLOWERS"/>
-<img src="https://img.shields.io/github/stars/Nikkhu007?affiliations=OWNER&style=for-the-badge&logo=github&color=A855F7&labelColor=0D1117&label=STARS"/>
 
 </div>
 
@@ -80,10 +78,10 @@ Third-year **Computer Engineering** student at **PCCOER (SPPU), Pune** — build
 |--------|---------|
 | **Stack** | React (Vite) · Node.js / Express · Python FastAPI · MongoDB |
 | **Scale** | 3-service architecture — frontend, REST API, isolated AI microservice |
-| **Performance** | GPU-accelerated recommendation engine (RTX 3050), optimized streaming pipeline |
-| **Security** | Hardened Express backend, JWT authentication, input validation & sanitization |
-| **Impact** | End-to-end AI product: personalized recommendations + live deployment |
-| **Repository** | [Nikkhu007/MelodAI](https://github.com/Nikkhu007/MelodAI) · [🌐 Live Demo](https://melod-ai-virid.vercel.app) |
+| **Engine** | scikit-learn recommender: TF-IDF content vectors blended with SVD collaborative filtering |
+| **Security** | JWT authentication, express-validator input checks, API keys kept server-side |
+| **Impact** | End-to-end AI product with an isolated Python recommendation service |
+| **Repository** | [Nikkhu007/MelodAI](https://github.com/Nikkhu007/MelodAI) — demo not currently hosted |
 
 MelodAI is my flagship build — a Spotify-style experience where an AI service analyzes listening patterns and serves personalized recommendations. Designing the split between the Node API layer and the Python AI microservice taught me real service-oriented architecture, not just tutorials.
 
@@ -116,7 +114,7 @@ Taking an app through Google Play review — signing, versioning, store listing,
 
 | Aspect | Details |
 |--------|---------|
-| **Stack** | React · Node.js / Express · MongoDB · AudD Recognition API |
+| **Stack** | React · Node.js / Express · MongoDB · ACRCloud Recognition API |
 | **Scale** | Real-time audio capture → processing → recognition pipeline |
 | **Performance** | Diagnosed & solved WebM/Opus codec incompatibility in audio fingerprinting |
 | **Security** | API-key isolation on the server, no client-side secrets |
@@ -135,14 +133,14 @@ The hardest bug I've chased: recognition silently failing because browser audio 
 
 | Aspect | Details |
 |--------|---------|
-| **Stack** | JavaScript · HTML/CSS · Stockfish engine · Pointer Events API |
-| **Scale** | Complete rules engine — castling, en passant, promotion, draw detection |
-| **Performance** | Move-generation correctness verified with perft testing |
+| **Stack** | React · Vite · Stockfish (WASM) · chess.js · Zustand |
+| **Scope** | Full legal move handling through chess.js, with an engine and analysis layer on top |
+| **Analysis** | Stockfish in a Web Worker, UCI output parsed into an eval bar, engine lines and per-move classification |
 | **Security** | Fully client-side — zero data collection |
-| **Impact** | PGN export/import, game clock, drag-and-drop rebuilt on pointer events for cross-browser support |
+| **Impact** | Game review with clickable eval graph, opening detection, PGN import/export, installable PWA |
 | **Repository** | [Nikkhu007/chess-master](https://github.com/Nikkhu007/chess-master) |
 
-Writing a chess rules engine from scratch and validating it with perft node counts taught me algorithmic rigor — every edge case matters when one illegal move breaks the whole game.
+The interesting part was the analysis layer: turning Stockfish's raw UCI output into an eval bar, three engine lines and a per-move review that labels mistakes and blunders, with an eval graph you can click to jump back to the position.
 
 </details>
 
@@ -150,18 +148,18 @@ Writing a chess rules engine from scratch and validating it with perft node coun
 <summary><b>💬 WhatsApp Clone — Full-Stack Chat Application</b></summary>
 <br/>
 
-> A modern, WhatsApp-inspired real-time chat application built natively for Android.
+> A WhatsApp-style Android UI built with Kotlin and Jetpack Compose, backed by a local Room database.
 
 | Aspect | Details |
 |--------|---------|
-| **Stack** | Kotlin · Android · Real-time messaging backend |
-| **Scale** | Full messaging flows — chats, contacts, real-time updates |
+| **Stack** | Kotlin · Jetpack Compose · Material 3 · Room |
+| **Scope** | Chat list, conversations, status stories and call history screens |
 | **Performance** | Native Android performance with modern UI patterns |
-| **Security** | Authenticated sessions & protected user data |
+| **Data** | Local Room database with seeded demo conversations — no network, no real messages |
 | **Impact** | Native mobile development beyond cross-platform frameworks |
 | **Repository** | [Nikkhu007/whatsapp](https://github.com/Nikkhu007/whatsapp) |
 
-Building the same product category natively in Kotlin — after shipping React Native apps — gave me a real comparison of both mobile approaches from the inside.
+Building the same product category natively in Kotlin, after React Native, made the difference concrete: Compose state and Room flows instead of JS components and AsyncStorage.
 
 </details>
 
@@ -214,9 +212,9 @@ Designing, building and shipping complete software products independently — ow
 
 - Shipped **10+ full-stack projects** across web (MERN, Next.js), mobile (React Native, Kotlin) and AI domains
 - Published a production finance app to the **Google Play Store** through the full EAS build & release pipeline
-- Architected a **3-service AI platform** (React + Express + Python FastAPI) with a GPU-accelerated recommendation engine
+- Architected a **3-service AI platform** (React + Express + Python FastAPI) with a scikit-learn recommendation engine
 - Built an **offline voice AI assistant** in Python — wake-word detection, Whisper STT, local LLM inference, TTS and vector memory
-- Deployed and maintain live products on **Vercel, Render, MongoDB Atlas and Oracle Cloud**
+- Deployed and maintain live products on **Vercel, Render and MongoDB Atlas**
 
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/> <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white"/>
 
@@ -232,7 +230,7 @@ Designing, building and shipping complete software products independently — ow
 | **11 Public Repositories** | Full-stack, mobile, AI and game projects — built, documented and shipped |
 | **Multi-Service Architect** | Designed a 3-service AI music platform with isolated Python AI microservice |
 | **Local AI Builder** | Engineered an offline Jarvis-style voice assistant running entirely on-device |
-| **Game Engine Rigor** | Chess rules engine verified with perft testing + Unity 2D platformer in development |
+| **Engine Analysis** | Stockfish (WASM) integration with eval graph and per-move game review |
 
 </div>
 
@@ -267,7 +265,6 @@ Uncomment & edit as you earn them:
 <a href="https://leetcode.com/u/Nikkhu007/"><img src="https://img.shields.io/badge/LeetCode-Solve-6D28D9?style=for-the-badge&logo=leetcode&logoColor=FFA116&labelColor=0D1117"/></a>
 <a href="https://www.geeksforgeeks.org/user/nikkhu007/"><img src="https://img.shields.io/badge/GeeksforGeeks-Practice-7C3AED?style=for-the-badge&logo=geeksforgeeks&logoColor=2F8D46&labelColor=0D1117"/></a>
 <a href="https://www.hackerrank.com/profile/Nikkhu007"><img src="https://img.shields.io/badge/HackerRank-Compete-8B5CF6?style=for-the-badge&logo=hackerrank&logoColor=00EA64&labelColor=0D1117"/></a>
-<a href="https://www.codechef.com/users/nikkhu007"><img src="https://img.shields.io/badge/CodeChef-Rank_Up-A855F7?style=for-the-badge&logo=codechef&logoColor=white&labelColor=0D1117"/></a>
 
 </div>
 
@@ -331,7 +328,7 @@ building:
 
 exploring:
   - LLM agents & AI-native product design
-  - Production deployment patterns (Oracle Cloud · Vercel · Render)
+  - Production deployment patterns (Vercel · Render · MongoDB Atlas)
 
 open_to:
   - SDE / AI internships
